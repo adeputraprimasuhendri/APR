@@ -1,0 +1,2 @@
+degree,window,mse,rmse,mae,r2,p_normality,total_return_%,buy_hold_return_%,alpha_%,cagr_%,sharpe,win_rate,profit_factor,final_strategy_x,buy_hold_x,max_drawdown_%,dd_duration_days,var_95_%,cvar_95_%,sortino,calmar,volatility_%,n_buy,n_sell,n_flat,buy_%,sell_%,flat_%,n_switches,avg_hold_days,autocorr,slope_mean,slope_std
+2,60,16774.8985,129.5179,86.4531,0.9952,0.0,2680.16,8390.84,-5710.69,14.61,0.8921,0.0867,1.4897,27.8,84.91,-20.93,4050,-0.7599,-2.3001,0.5741,0.698,16.86,1035,917,4194,16.84,14.92,68.24,995,6.18,0.7448,0.7191,16.5279
